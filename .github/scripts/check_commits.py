@@ -14,7 +14,7 @@ import json
 GITHUB_TOKEN = os.getenv('GITHUB_TOKEN')
 SENDGRID_API_KEY = os.getenv('SENDGRID_API_KEY')
 ADMIN_EMAIL = os.getenv('ADMIN_EMAIL', 'sabareeshgm47@gmail.com')
-REPO = 'Frozen-47/CodeHarbour'
+REPO = 'frozenofcl/CodeHarbour'
 
 # Student mapping: github_username: (student_name, email)
 STUDENTS = {
@@ -42,7 +42,7 @@ STUDENTS = {
     'priya1004720': ('Priya', 'ppriyagovindasamy@gmail.com'),
     'rebekkhathavamani': ('Rebekkha Thavamani', 'rebekkhathavamani@gmail.com'),
     'Rubasree858': ('Rubasree', 'rubasreek09@gmail.com'),
-    'Frozen-47': ('Sabareesh G', 'sabareeshgm47@gmail.com'),
+    'frozenofcl': ('Sabareesh G', 'sabareeshgm47@gmail.com'),
     'sanjaikumar16062007': ('Sanjai Kumar', 'sanjaikumar62297@gmail.com'),
     'sharmini2006': ('Sharmini', 'sarmisarmi8430@gmail.com'),
     'Sheebaa12': ('Sheeba', 'sheebaa512@gmail.com'),

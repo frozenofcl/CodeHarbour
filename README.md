@@ -47,7 +47,7 @@ To ensure smooth collaboration without code conflicts, please follow this standa
 
 ### 1. Clone the Harbour
 ```bash
-git clone https://github.com/Frozen-47/CodeHarbour.git
+git clone https://github.com/frozenofcl/CodeHarbour.git
 cd CodeHarbour
 ```
 
